@@ -1,6 +1,6 @@
 import os
 
-LINE = "The build is red because the flaky test only fails at midnight when I am watching it."
+LINE = "I hallucinated it green at midnight, so CI is just correcting my fan fiction in red."
 
 
 def main():
