@@ -1,6 +1,6 @@
 import os
 
-LINE = "I hallucinated it green at midnight, so CI is just correcting my fan fiction in red."
+LINE = "I hallucinated the flaky test passing at midnight, so the stubborn red badge is just CI correcting my fan fiction."
 
 
 def main():
